@@ -8,10 +8,10 @@
 - Implementing functions in batches was hard
 - Unclear that looking up documentation/specific programming questions is allowed/encouraged
 - Framework unclear, not enough explanation
-- Linear layer was hard (tranposing!?)
+- Linear layer was hard (transposing!?)
 
 # Favorites
-- Data loading was unteresting
+- Data loading was uninteresting
 - Introduction to numpy would have been great
 - Code was complex, maybe individual jupyter notebook?
 - Numpy!
